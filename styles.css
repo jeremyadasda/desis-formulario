@@ -1,0 +1,65 @@
+* {
+    font-family: Arial, sans-serif;
+}
+
+label,span{
+    font-size: 16px;
+}
+
+textarea,input,select,button{
+    border-radius: 5px;
+    font-size: 16px;
+}
+input,select,textarea{
+    height: 30px;
+    margin-top: 5px;
+    font-size: 16px;
+}
+
+#main{
+    border-radius:10px;
+    display: block;
+    width: 60%;
+    border-color: black;
+    border-style: inset;
+    padding:5px;
+    margin:50px;
+    box-shadow: 4px 4px 8px 4px rgba(0, 0, 0, 0.5);
+}
+
+.input-column{
+    display:flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.input-group{
+    display:grid;
+    width: 100%;
+    margin-inline: 20px;
+    margin-bottom: 10px;
+}
+
+.checkbox-column{
+    display:grid;
+    justify-content: start;
+    width: 100%;
+}
+
+.checkbox-group{
+    display:inline-flex;
+    justify-content: start;
+    align-items: center;
+    margin-inline: 20px;
+    width: 100%;
+}
+
+label.material{
+    margin-inline: 10px;
+}
+
+.textarea-group{
+    display:grid;   
+    margin-inline: 20px;
+
+}

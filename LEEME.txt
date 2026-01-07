@@ -1,0 +1,11 @@
+PHP 8.3.14, PGSQL 17
+-- INSTALAR EL PROYECTO -- 
+1. Para correr el proyecto es necesario tener XAMPP. Configurar php.ini y activar "extension=pdo_pgsql" (quitar el ";" al principio de la linea) (si no hacemos este paso tendremos error de CORS y PDO)
+2. En el motor Postgres crear base de datos "formulario_producto" usuario "postgres" clave "123456". Dentro de esta ejecutar el script presente en ./SQL/db.sql
+3. Acceder a la carpeta htdocs del directorio de instalacion por defecto de xampp (C:\xampp\htdocs). Borrar todo el contenido ahi dentro. Copiar todo el contenido del repositorio en esta carpeta.
+4. Encender apache en XAMPP, y acceder a la pagina mediante localhost (http://localhost)
+
+
+-- NOTAS -- 
+Los materiales tambien vienen de base de datos y tienen su tabla pivote con producto para mejorar la busqueda por material.
+Muchas gracias por la oportunidad y ojala quedar!
